@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Personal Website</title>
+   <link rel="stylesheet" href="education.css">
+   <link rel="stylesheet" href="education1.css">
+</head>
+<body>
+  <header>
+    <h1>Welcome to My Website</h1>
+  </header>
+
+  <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="education1.html">Education</a>
+      <a href="skills.html">Skills</a>
+       <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+  <section>
+    <div class="edu-card">
+      <h3>Bachelor’s Degree in Computer Science</h3>
+      <p><strong>University:</strong> Wolaita Sodo University</p>
+      <p><strong>Year:</strong> 2016-present</p>
+      <p><strong>Overview:</strong> Focused on computer systems, programming, web development, and data management. Completed multiple team projects involving website design, database management, and cybersecurity fundamentals.</p>
+    </div>
+
+    <div class="edu-card">
+      <h3>High School Education</h3>
+      <p><strong>School:</strong> Adjibar  Secondary School</p>
+      <p><strong>Year:</strong> 2010  – 2014</p>
+      <p><strong>Overview:</strong> Graduated with honors in Natural Science stream. Excelled in mathematics, physics, and computer studies, sparking interest in technology and innovation.</p>
+    </div>
+
+    <div class="edu-card">
+      <h3>Elementary and Middle School</h3>
+      <p><strong>School:</strong> Fitto elementary school</p>
+      <p><strong>Year:</strong> 2002 – 2010</p>
+      <p><strong>Overview:</strong> Built a strong academic foundation and developed curiosity for problem-solving, teamwork, and creativity.</p>
+    </div>
+    <h2 style="text-align: center; color:brown">Quick Access</h2>
+    <p>Click me more About information background </p>
+    <button id="educationBtn">View My Education Background</button>
+  </section>
+
+  <script>
+    document.getElementById('educationBtn').addEventListener('click', function() {
+        window.location.href = 'education.html'; 
+    });
+  </script>
+  <footer>
+    <p>© 2025 Salamlak Silesh, All rights reserved</p>
+  </footer>
+</body>
+</html>

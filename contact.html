@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Personal Website</title>
+   <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+  <header>
+    <h2>Contact Me</h2>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="education1.html">Education</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <section>
+    <h1>Contact Information</h1>
+    <p style="text-align:center; color:#555;">
+      I’d love to hear from you! Please fill out the form below to send me a message, 
+                    or reach me directly through my contact information.
+    </p>
+
+    <hr>
+
+    <form id="contactForm">
+      <div class="wrap">
+        <input type="text" id="tname" name="name" placeholder="Your Name" required>
+        <input type="email" id="email" name="email" placeholder="Your Email" required>
+        <input type="tel" id="phone" name="phone" placeholder="Phone Number (+251 9...)" pattern="\+?[0-9\-\s]{7,}" title="Enter a valid phone number" required>
+        <input type="password" id="password" name="password" placeholder="password" required>
+      </div>
+      <div class="radio-group" role="radiogroup" aria-labelledby="genderLabel">
+        <span id="genderLabel" style="font-weight:600;">Gender:</span>
+        <label><input type="radio" name="gender" value="Male" required> Male</label>
+        <label><input type="radio" name="gender" value="Female"> Female</label>
+      </div>
+
+      <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+
+      <button type="submit">Send Message</button>
+       <p id="thankYouMessage" style="display:none; text-align:center; color:green; font-weight:bold; margin-top:15px;">
+       Thank you for contacting me!
+         </p>
+    </form>
+
+    <hr>
+
+    <div class="contact-info"> 
+      <p><strong>&#128231;Email:</strong> <a href="mailto:salamlaksilesh182@gmail.com">salamlaksilesh182@gmail.com</a></p>
+       <p><strong>Telegram:</strong><a href="https://t.me/+251933992881" target="_blank">Telegram</a></p>
+       <p><strong>&#128172;  WhatsApp:</strong><a href="https://wa.me/251933992881" target="_blank">WhatsApp</a>
+      <p><strong>&#128222; Phone number:</strong> +251 933992881</p>
+      <p><strong>&#127759; Location:</strong> Addis Ababa, Ethiopia</p>
+    </div>
+  </section>
+ 
+
+  <footer>
+    <p>© 2025 Salamlak Silesh, All rights reserved</p>
+  </footer>
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+  const thankYou = document.getElementById("thankYouMessage");
+  thankYou.style.display = "block";
+  this.reset();
+  setTimeout(() => {
+    thankYou.style.display = "none";
+  }, 5000);
+});
+</script>
+</body>
+</html>
+
+  

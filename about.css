@@ -1,0 +1,206 @@
+
+body {
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      font-family: Arial, sans-serif;
+      margin: 0;
+      color: #f5f5f5;
+        min-height: 100vh;
+      display: flex;
+       flex-direction: column;
+       scroll-behavior: smooth;
+    
+    }     header {
+      background-color: #9aa6bf;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    h1{color:lightcoral ;
+       text-align:center;
+    }
+  
+  
+    nav {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(12px);
+  padding: 12px 0;
+  border-radius: 100px;
+  width: 90%;
+  margin: 20px auto;
+  text-align: right;
+  box-shadow: 0 4px 25px rgba(0,0,0,0.3);
+  animation: fadeUp 1s ease-in-out;
+}
+
+nav a {
+  color: #f0e68c;
+  text-decoration: none;
+  margin: 0 18px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  position: relative;
+  transition: all 0.4s ease;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 3px;
+  background: #00eaff;
+  left: 0;
+  bottom: -5px;
+  transition: width 0.3s ease;
+  border-radius: 5px;
+}
+section p{
+
+  max-width: 800px;
+  margin: 40px auto;
+  text-align: center;
+  line-height: 1.8;
+  font-size: 1.2rem;
+  color: #f8f9fa;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 25px 35px;
+  border-radius: 20px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+  animation: fadeUp 1.2s ease-in-out;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  backdrop-filter: blur(10px);
+}
+section p:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 35px rgba(0, 221, 255, 0.4);
+  background: rgba(0, 221, 255, 0.1);
+  color: #00eaff;
+  text-shadow: 0 0 12px #00eaff;
+}
+nav {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(12px);
+  padding: 12px 0;
+  border-radius: 100px;
+  width: 90%;
+  margin: 20px auto;
+  text-align: right;
+  box-shadow: 0 4px 25px rgba(0,0,0,0.3);
+  animation: fadeUp 1s ease-in-out;
+}
+
+nav a {
+  color: #f0e68c;
+  text-decoration: none;
+  margin: 0 18px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  position: relative;
+  transition: all 0.4s ease;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 3px;
+  background: #00eaff;
+  left: 0;
+  bottom: -5px;
+  transition: width 0.3s ease;
+  border-radius: 5px;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+nav a:hover {
+  color: #00eaff;
+  text-shadow: 0 0 15px #00eaff;
+}
+ul {
+      max-width: 900px;
+      margin: 40px auto;
+      background: white;
+
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
+    ul:hover{
+        transform: scale(1.02);
+  box-shadow: 0 0 30px rgb(68, 3, 248);}
+    .wrap{
+        max-width:900px;
+        margin:36px auto;
+        padding:0 18px;
+        display:flex;
+        gap:28px;
+        align-items:center;
+        flex-wrap:wrap;
+        
+    }
+  .photo {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  transition: transform 0.6s ease, box-shadow 0.6s ease, filter 0.6s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+    .photo:hover {
+  transform: scale(1.1);
+  filter: brightness(1.1) saturate(1.2);
+  box-shadow: 0 8px 25px rgba(11, 116, 222, 0.5);
+  border: 3px solid #0b74de;
+}
+
+   
+    audio {
+  border-radius: 10px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+audio:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(11, 116, 222, 0.4);
+}
+    video {
+  border-radius: 10px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease, filter 0.4s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+    video:hover {
+  transform: scale(1.05);
+  filter: brightness(1.15);
+  box-shadow: 0 8px 25px rgba(11, 116, 222, 0.4);
+  border: 3px solid #0b74de;
+}
+button {
+  background-color: #0b74de;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 16px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background 0.4s ease, transform 0.3s ease, box-shadow 0.4s ease;
+}
+button:hover {
+ background: linear-gradient(45deg, #005fcc, #00b8d9);
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 6px 18px rgba(11, 116, 222, 0.4);
+}
+
+       
+      footer {
+        text-align: center;
+        padding: 20px;
+        background: rgba(255, 255, 255, 0.08);
+        color: #00d4ff;
+        font-weight: 600;
+        margin-top: 50px;
+        letter-spacing: 0.5px;
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
+    }

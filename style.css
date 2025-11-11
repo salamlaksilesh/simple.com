@@ -1,0 +1,286 @@
+
+/* ===========================
+   HOME PAGE STYLES
+   =========================== */
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  font-family: Arial, sans-serif;
+  margin: 0;
+  color: #f5f5f5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  scroll-behavior: smooth;
+}
+
+/* ---------- Header ---------- */
+header {
+  background-color: #9a669a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* ---------- Navigation Bar ---------- */
+nav {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  padding: 12px 0;
+  border-radius: 100px;
+  width: 90%;
+  margin: 20px auto;
+  text-align: right;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.3);
+  animation: fadeUp 1s ease-in-out;
+}
+
+nav a {
+  color: #f0e68c;
+  text-decoration: none;
+  margin: 0 18px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  position: relative;
+  transition: all 0.4s ease;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 3px;
+  background: #00eaff;
+  left: 0;
+  bottom: -5px;
+  transition: width 0.3s ease;
+  border-radius: 5px;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+nav a:hover {
+  color: #00eaff;
+  text-shadow: 0 0 15px #00eaff;
+}
+
+/* ---------- Hero Section ---------- */
+.hero {
+  padding: 80px 20px;
+  text-align: center;
+  background: linear-gradient(120deg, #ffecd2, #fcb69f);
+  border-radius: 15px;
+  margin: 30px auto;
+  max-width: 1000px;
+  box-shadow: 0 8px 30px red;
+}
+
+.hero h1 {
+  font-size: 3em;
+  color: #4b0082;
+  text-shadow: 2px 2px 5px rgba(255, 255, 255, 0.6);
+  margin-bottom: 15px;
+}
+
+.hero p {
+  max-width: 650px;
+  color: #333;
+  font-size: 1.2em;
+  line-height: 1.6;
+  margin: 0 auto;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  background: #0b74de;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  margin-top: 20px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: 0.4s ease;
+}
+
+.btn:hover {
+  background: linear-gradient(45deg, #005fcc, #00b8d9);
+  transform: scale(1.2);
+}
+
+/* ---------- Quick Contact ---------- */
+.quick-contact {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.quick-contact a {
+  display: inline-block;
+  margin: 0 10px;
+  padding: 12px 20px;
+  background: linear-gradient(45deg, #9a669a, #b88bb8);
+  color: white;
+  text-decoration: none;
+  border-radius: 25px;
+  letter-spacing: 0.5px;
+  font-weight: bold;
+  transition: 0.5s;
+}
+
+.quick-contact a:hover {
+  background: #551fd3;
+  transform: scale(1.3);
+  box-shadow: 0 8px 25px red;
+}
+
+/* ---------- Images ---------- */
+.photo {
+  width: 250px;
+  height: 250px;
+  border-radius: 20px;
+  object-fit: cover;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.photo:hover {
+  transform: scale(1.2);
+  box-shadow: 0 8px 20px rgba(93, 9, 190, 0.6);
+  border: 3px solid #0f0bde;
+}
+
+.image-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.side-photo {
+  width: 300px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: all 0.4s ease;
+}
+
+.side-photo:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 20px rgba(0, 255, 106, 0.6);
+  border: 3px solid #0bde40;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #00d4ff;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  margin-top: auto;
+}
+
+/* ===========================
+   RESPONSIVE DESIGN
+   =========================== */
+
+/* Tablets (max-width: 768px) */
+@media (max-width: 768px) {
+  nav {
+    text-align: center;
+    border-radius: 20px;
+  }
+
+  nav a {
+    display: block;
+    margin: 10px 0;
+  }
+
+  .hero {
+    padding: 40px 20px;
+    margin: 20px;
+  }
+
+  .hero h1 {
+    font-size: 2em;
+  }
+
+  .hero p {
+    font-size: 1em;
+  }
+
+  .photo, .side-photo {
+    width: 80%;
+    height: auto;
+  }
+
+  .image-row {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  footer {
+    font-size: 14px;
+  }
+}
+
+/* Phones (max-width: 480px) */
+@media (max-width: 480px) {
+  header h2 {
+    font-size: 20px;
+  }
+
+  nav a {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .hero h1 {
+    font-size: 1.5em;
+  }
+
+  .btn {
+    padding: 8px 15px;
+    font-size: 14px;
+  }
+
+  .photo, .side-photo {
+    width: 100%;
+  }
+
+  .quick-contact a {
+    display: block;
+    margin: 10px auto;
+  }
+}
+
+/* ---------- Animations ---------- */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+    
+
+
+
+
+    
+    
+    
+    
+  
+  
+        
+  
+
